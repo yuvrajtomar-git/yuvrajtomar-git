@@ -2,11 +2,11 @@
 
 B.E. Biotechnology student at M.S. Ramaiah Institute of Technology, Bengaluru. I work on cancer gene expression analysis, molecular docking and Python for biological data, and I'm applying for master's programmes in bioinformatics.
 
-Focus: triple-negative breast cancer (TNBC) gene expression, molecular docking, Python
-Contact: yuvrajtomar.work@gmail.com | LinkedIn
+**Focus:** triple-negative breast cancer (TNBC) gene expression, molecular docking, Python
 
-Projects
+**Contact:** yuvrajtomar.work@gmail.com | [LinkedIn](https://linkedin.com/in/yuvrajtomar2005)
 
-TNBC expression analysis (coming soon)
+**Projects**
 
-Molecular docking pipeline (coming soon)
+- TNBC expression analysis (coming soon)
+- Molecular docking pipeline (coming soon)
