@@ -8,5 +8,5 @@ B.E. Biotechnology student at M.S. Ramaiah Institute of Technology, Bengaluru. I
 
 **Projects**
 
-- TNBC expression analysis (coming soon)
+- TNBC expression analysis: (https://github.com/yuvrajtomar-git/tnbc-expression-tcga)
 - Molecular docking pipeline (coming soon)
