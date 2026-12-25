@@ -8,5 +8,5 @@ B.E. Biotechnology student at M.S. Ramaiah Institute of Technology, Bengaluru. I
 
 **Projects**
 
-- TNBC expression analysis: (https://github.com/yuvrajtomar-git/tnbc-expression-tcga)
-- Molecular docking pipeline (coming soon)
+- [TNBC expression analysis](https://github.com/yuvrajtomar-git/tnbc-expression-tcga): comparing four genes across breast cancer subtypes in public TCGA data
+- [TNBC subtype classifier](https://github.com/yuvrajtomar-git/tnbc-subtype-classifier): cross-validated machine learning on TCGA-BRCA (ROC AUC about 0.95 with a wide gene panel)
